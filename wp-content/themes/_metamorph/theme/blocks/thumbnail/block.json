@@ -1,0 +1,14 @@
+{
+	"name": "acf/thumbail",
+	"title": "Work Thumbnail Card",
+	"description": "A thumbnail card block.",
+	"category": "formatting",
+	"icon": "format-quote",
+	"acf": {
+		"mode": "preview",
+		"renderTemplate": "workthumb-template.php"
+	},
+	"supports": {
+		"align": true
+	}
+}

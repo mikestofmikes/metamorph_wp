@@ -1,0 +1,15 @@
+{
+	"name": "acf/portfolio",
+	"title": "Portfolio",
+	"description": "Portfolio Section.",
+	"category": "formatting",
+	"icon": "images-alt2",
+	"acf": {
+		"mode": "preview",
+		"renderTemplate": "portfolio-template.php"
+	},
+	"supports": {
+		"align": true,
+		"jsx": true
+	}
+}

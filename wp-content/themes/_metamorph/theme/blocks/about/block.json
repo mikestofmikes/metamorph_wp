@@ -1,0 +1,14 @@
+{
+	"name": "acf/about",
+	"title": "About",
+	"description": "Abouts Section.",
+	"category": "formatting",
+	"icon": "format-quote",
+	"acf": {
+		"mode": "preview",
+		"renderTemplate": "about-template.php"
+	},
+	"supports": {
+		"align": true
+	}
+}

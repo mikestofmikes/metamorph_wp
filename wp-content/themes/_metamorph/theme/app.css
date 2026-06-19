@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+
+
+.fade-in {
+            animation: fadeIn 0.8s ease-in;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+    canvas {
+        background: #333333;
+        width: 100%;
+        height: 100vh;
+        display: block;
+    }
+    .box-tag {
+        transition: all 0.5s ease;
+    }
+    .box-tag:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    }
+    .scroll-downs {
+        position: absolute;
+        /* top: 0; */
+        right: 0;
+        bottom: -150px;
+        left: 0;
+        margin: auto;
+        
+        width :34px;
+        height: 55px;
+    }
+        .mousey {
+        width: 3px;
+        padding: 10px 15px;
+        height: 35px;
+        border: 2px solid #fff;
+        border-radius: 25px;
+        opacity: 0.75;
+        box-sizing: content-box;
+    }   
+    .scroller {
+        width: 3px;
+        height: 10px;
+        border-radius: 25%;
+        background-color: #fff;
+        animation-name: scroll;
+        animation-duration: 2.2s;
+        animation-timing-function: cubic-bezier(.15,.41,.69,.94);
+        animation-iteration-count: infinite;
+    }
+        @keyframes scroll {
+        0% { opacity: 0; }
+        10% { transform: translateY(0); opacity: 1; }
+        100% { transform: translateY(15px); opacity: 0;}
+    }
+    .portfolio div img{
+        opacity: 1; 
+        transition: opacity 0.5s ease;
+    }
+    .portfolio div:hover img{
+        opacity: 0; 
+        transition: opacity 0.5s ease;
+    }
+
+    .fade{
+        opacity: 0.5; 
+        transition: opacity 0.5s ease;
+    }
+    .fade:hover{
+        opacity: 1; 
+        transition: opacity 0.5s ease;
+    }
+    #butterfly{
+            width: 320px;
+            height: 254px;
+            overflow: hidden;
+            background: url('/img/butterfly_anim.png') repeat-x left;
+        }

@@ -1,0 +1,15 @@
+{
+	"name": "acf/grid",
+	"title": "Grid",
+	"description": "Grid Section.",
+	"category": "formatting",
+	"icon": "format-quote",
+	"acf": {
+		"mode": "preview",
+		"renderTemplate": "grid-template.php"
+	},
+	"supports": {
+		"align": true,
+		"jsx": true
+	}
+}

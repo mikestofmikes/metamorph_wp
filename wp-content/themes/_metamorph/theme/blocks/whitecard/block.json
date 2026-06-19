@@ -1,0 +1,14 @@
+{
+	"name": "acf/whitecard",
+	"title": "White Card",
+	"description": "A custom card block.",
+	"category": "formatting",
+	"icon": "format-quote",
+	"acf": {
+		"mode": "preview",
+		"renderTemplate": "whitecard-template.php"
+	},
+	"supports": {
+		"align": true
+	}
+}
